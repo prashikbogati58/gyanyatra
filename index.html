@@ -14,12 +14,12 @@
 <p><strong>App:</strong> GyanYatra – Nepali GK Quiz (Android, package com.gyanyatra.quiz)<br>
 <strong>Publisher:</strong> Prashik Bogati<br>
 <strong>Contact:</strong> <a href="mailto:prashikbogati@gmail.com">prashikbogati@gmail.com</a><br>
-<strong>Effective date:</strong> 22 December 2026</p>
+<strong>Effective date:</strong> 24 December 2026</p>
 
 <h2>Summary</h2>
 <ul>
-  <li>There is no account and no sign-in. We do not run our own server, and we do not receive your quiz data.</li>
-  <li>Your progress, settings and your year of birth (if you give it) are stored only on your phone.</li>
+  <li>You can use the whole quiz without an account or sign-in. Your progress, settings and your year of birth (if you give it) are then stored only on your phone.</li>
+  <li>The daily challenge leaderboard is optional. Only if you join it, your nickname, picture and daily scores are sent to our online database, and other players who have joined can see them. You can <a href="#delete">leave and delete them</a> at any time.</li>
   <li>The app shows ads from Google AdMob when you are online. Google may process some device and usage information to serve ads and measure them, as described below.</li>
 </ul>
 
@@ -29,19 +29,40 @@
   <li>your language, theme, vibration and daily-reminder settings;</li>
   <li>quiz progress: answers in unfinished quizzes, results, XP, streaks and achievements, the questions you answered wrongly (“My mistakes”) and the questions you saved;</li>
   <li>your year of birth, if you choose to give it;</li>
+  <li>your nickname and picture, if you choose them, and, if you join the leaderboard, the key to your leaderboard entry, the days already sent and the names you have hidden;</li>
   <li>counters that limit how often ads are shown.</li>
 </ul>
-<p>This information is not sent to us. You can delete your quiz progress at any time in <em>Settings → Clear progress</em> (saved questions are kept until you remove them or uninstall the app). You can change your year of birth in <em>Settings → Year of birth</em>. Uninstalling the app or clearing its storage in Android settings removes everything the app has stored. If backup is turned on in your phone's Android settings, Android may include this app's data in your device backup to your Google account, so that your progress can be restored on a new phone. That backup is handled by Google under your account settings; we cannot access it.</p>
+<p>This information is not sent to us, except what the leaderboard section below describes. You can delete your quiz progress at any time in <em>Settings → Clear progress</em> (saved questions are kept until you remove them or uninstall the app). You can change your year of birth in <em>Settings → Year of birth</em>. Uninstalling the app or clearing its storage in Android settings removes everything the app has stored. If backup is turned on in your phone's Android settings, Android may include this app's data in your device backup to your Google account, so that your progress can be restored on a new phone. That backup is handled by Google under your account settings; we cannot access it.</p>
 <p><strong>Backup files you make.</strong> In <em>Settings → Backup</em> you can save your progress and settings (including your year of birth, if you gave it) as a file in a place you choose, such as your phone's Downloads folder or a cloud drive, and restore it later. The app writes or reads that file only when you ask, through Android's own file picker. The file is yours: we never receive it, and where it is stored is up to you.</p>
 <p><strong>Reporting a problem with a question.</strong> “Report a problem” opens your own email app with a message addressed to us. It contains the question's number and text, the app and question-bank versions and the language shown. Nothing is sent unless you send the email; if you do, we receive your email address and what you write, and use them only to fix the question and reply to you.</p>
 
+<h2 id="leaderboard">Daily challenge leaderboard (optional)</h2>
+<p>Nothing is sent for the leaderboard until you press “Join the leaderboard”. After that, we process:</p>
+<ul>
+  <li><strong>your nickname and the ready-made picture you picked.</strong> Please do not use your full name or contact details as a nickname;</li>
+  <li><strong>your daily challenge results:</strong> the date, the number of correct answers, the time taken, your weekly total and when the score was sent. The answers themselves are not sent;</li>
+  <li><strong>a random account number</strong> created when you join, so that only you can change or delete your entry. It is not linked to your name, email address or phone number;</li>
+  <li><strong>reports:</strong> if you report a name, the reported name and account number, your account number and the time.</li>
+</ul>
+<p>Other players who have joined can see your nickname, picture, number of correct answers, time or days played, and place. We use this information only to run the leaderboard and keep its names suitable for everyone. We do not sell it or use it for advertising.</p>
+<p>The leaderboard runs on Google Firebase (Firebase Authentication and Cloud Firestore), which processes the data for us. The leaderboard database is in Mumbai, India. Firebase Authentication runs in the United States and also logs the IP address and basic app or device information (the “user agent”) for security. Google says it keeps these logged IP addresses for a few weeks. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+<h2 id="delete">Deleting your leaderboard data</h2>
+<ul>
+  <li><strong>In the app:</strong> open <em>Leaderboard → Leave and delete my scores</em>. This deletes your scores, nickname and picture from the leaderboard, and your account number. Your progress on the phone stays.</li>
+  <li><strong>Without the app:</strong> email <a href="mailto:prashikbogati@gmail.com?subject=Delete%20my%20GyanYatra%20leaderboard%20data">prashikbogati@gmail.com</a> with your nickname and a day you played. We may ask for the score, to find the right entry. We will then delete it.</li>
+</ul>
+<p>Uninstalling the app or clearing its storage does not by itself delete leaderboard data, so please leave the leaderboard first. While you are a member, the app removes your daily scores older than about 30 days when you use it. Reports are kept until we have dealt with them. Google may keep deleted account data in its backup systems for up to 180 days.</p>
+
 <h2>Year of birth and children</h2>
-<p>GyanYatra is suitable for all ages, including children. When you first open the app, it asks for your year of birth. You can choose “Prefer not to say”. The year is stored only on your phone and is used only to decide how ads are requested:</p>
+<p>GyanYatra is suitable for all ages, including children. When you first open the app, it asks for your year of birth. You can choose “Prefer not to say”. The year is stored only on your phone and is used to decide how ads are requested and whether a nickname can be typed:</p>
 <ul>
   <li>Children, and anyone who does not give a year, receive only child-directed ad requests. These do not use the advertising ID and do not show personalised or interest-based ads, and the content is limited to general-audience (G) ratings. These users see banner ads only and no full-screen ads.</li>
   <li>For teenagers, Google applies its teen ad treatment.</li>
+  <li>On the leaderboard, children, and anyone who does not give a year, can only use ready-made nicknames such as “Quick Rabbit 27”. They cannot type a name. There is no chat and no way to contact other players.</li>
 </ul>
-<p>The year of birth itself is never sent to Google or to anyone else.</p>
+<p>Parents can ask us to delete a child's leaderboard entry as described <a href="#delete">above</a>.</p>
+<p>The app does not send the year of birth itself to us, to Google or to anyone else.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>The app uses the Google Mobile Ads SDK and Google's User Messaging Platform (consent) SDK. When ads are requested, Google may collect and process the following, according to Google's disclosures:</p>
@@ -62,10 +83,10 @@
 <p>You can also reset or delete your advertising ID in your phone's Android settings.</p>
 
 <h2>Permissions</h2>
-<p>The app uses internet and network-state access (for ads and consent) vibration (answer feedback, which you can switch off in Settings), and notifications (only if you turn on the daily reminder: the app asks for permission then, and the reminder is scheduled on your phone; no push service or server is used). It does not request location, camera, microphone, contacts or file access. The advertising-ID permissions come from the Google Mobile Ads SDK.</p>
+<p>The app uses internet and network-state access (for ads, consent and the optional leaderboard), vibration (answer feedback, which you can switch off in Settings), and notifications (only if you turn on the daily reminder: the app asks for permission then, and the reminder is scheduled on your phone; no push service or server is used). It does not request location, camera, microphone, contacts or file access. The advertising-ID permissions come from the Google Mobile Ads SDK.</p>
 
 <h2>Security and retention</h2>
-<p>Data on your phone stays until you clear it or uninstall the app. Google's retention is described in its policies. No method of storage or transmission is completely secure.</p>
+<p>Data on your phone stays until you clear it or uninstall the app. Leaderboard data is sent over encrypted connections and is kept and deleted as described <a href="#delete">above</a>. Google's retention is described in its policies. No method of storage or transmission is completely secure.</p>
 
 <h2>Changes and contact</h2>
 <p>We will post any changes on this page and update the effective date. For questions or requests, contact <a href="mailto:prashikbogati@gmail.com">prashikbogati@gmail.com</a>.</p>
