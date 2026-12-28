@@ -14,19 +14,19 @@
 <p><strong>App:</strong> GyanYatra – Nepali GK Quiz (Android, package com.gyanyatra.quiz)<br>
 <strong>Publisher:</strong> Prashik Bogati<br>
 <strong>Contact:</strong> <a href="mailto:prashikbogati@gmail.com">prashikbogati@gmail.com</a><br>
-<strong>Effective date:</strong> 27 December 2026</p>
+<strong>Effective date:</strong> 28 December 2026</p>
 
 <h2>Summary</h2>
 <ul>
   <li>You can use the whole quiz without an account or sign-in. Your progress, settings and your year of birth (if you give it) are then stored on your phone and not sent to us.</li>
   <li>The daily challenge leaderboard is optional. Only if you join it, your nickname, picture, level title and daily scores are sent to our online database, and other players can see them. You can <a href="#delete">leave and delete them</a> at any time.</li>
-  <li>The app shows ads from Google AdMob when you are online. Google may process some device and usage information to serve ads and measure them, as described below.</li>
+  <li>The app shows ads from Google AdMob when you are online and use it in English. In Nepali it shows no ads. Google may process some device and usage information to serve ads and measure them, as described below.</li>
 </ul>
 
 <h2>Information stored on your phone</h2>
 <p>GyanYatra saves the following in its private storage on your phone:</p>
 <ul>
-  <li>your language, theme, vibration and daily-reminder settings;</li>
+  <li>your language, theme, vibration and notification settings;</li>
   <li>your Lok Sewa study plan (post and exam date), if you make one;</li>
   <li>quiz progress: answers in unfinished quizzes, results, XP, coins, streaks and achievements, the questions you answered wrongly (“My mistakes”) and the questions you saved;</li>
   <li>your year of birth, if you choose to give it;</li>
@@ -38,6 +38,10 @@
 <p><strong>Sharing a result.</strong> If you share a result as a picture, the app makes the picture on your phone and hands it to the app you choose. It shows the score, the quiz and your level title, not your nickname. Nothing is sent to us.</p>
 <p><strong>Sending feedback.</strong> “Send feedback” in Settings opens your own email app with a message to us that contains the app version and language. Nothing is sent unless you send the email.</p>
 <p><strong>Reporting a problem with a question.</strong> “Report a problem” opens your own email app with a message addressed to us. It contains the question's number and text, the app and question-bank versions and the language shown. Nothing is sent unless you send the email; if you do, we receive your email address and what you write, and use them only to fix the question and reply to you.</p>
+
+<h2 id="updates">New version notification</h2>
+<p>When you allow notifications for the app, it can send you a message when a new version is on Google Play. For this the app registers your phone with Google Firebase Cloud Messaging, which creates a random registration number for this app on your phone and notes the app language. As with any internet connection, Google also receives your IP address and basic app and device information. We cannot see who gets the message, and we do not use it for advertising. The app does not do this if you gave no year of birth or one that may mean you are under 13.</p>
+<p>To stop it, open your phone's Settings, then Apps → GyanYatra → Notifications, and turn off “New versions” (or all notifications). The next time you open the app online, it deletes the registration. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2 id="leaderboard">Daily challenge leaderboard (optional)</h2>
 <p>Opening the leaderboard creates a random account number with Firebase, so that the app can show it to you. Your nickname, picture, title and scores are not sent until you join. After that, we process:</p>
@@ -58,7 +62,7 @@
 <p>Uninstalling the app or clearing its storage does not by itself delete leaderboard data, so please leave the leaderboard first. While you are a member, the app removes your daily scores older than about 30 days when you use it. Reports are kept until we have dealt with them. Google may keep deleted account data in its backup systems for up to 180 days.</p>
 
 <h2>Year of birth and children</h2>
-<p>GyanYatra is suitable for all ages, including children. When you first open the app, it asks for your year of birth. You can choose “Prefer not to say”. The year is stored on your phone, is not sent to us, and is used to decide how ads are requested and which nickname other players may see:</p>
+<p>GyanYatra is suitable for all ages, including children. When you first open the app, it asks for your year of birth. You can choose “Prefer not to say”. The year is stored on your phone, is not sent to us, and is used to decide how ads are requested, which nickname other players may see and whether new version messages are sent to this phone:</p>
 <ul>
   <li>Children, and anyone who does not give a year, receive only child-directed ad requests. These do not use the advertising ID and do not show personalised or interest-based ads, and the content is limited to general-audience (G) ratings. These users see banner ads only and no full-screen ads.</li>
   <li>For teenagers, Google applies its teen ad treatment.</li>
@@ -86,7 +90,7 @@
 <p>You can also reset or delete your advertising ID in your phone's Android settings.</p>
 
 <h2>Permissions</h2>
-<p>The app uses internet and network-state access (for ads, consent and the optional leaderboard), vibration (answer feedback, which you can switch off in Settings), and notifications (only if you turn on the daily reminder: the app asks for permission then, and the reminder is scheduled on your phone; no push service or server is used). It does not request location, camera, microphone, contacts or file access. The advertising-ID permissions come from the Google Mobile Ads SDK.</p>
+<p>The app uses internet and network-state access (for ads, consent and the optional leaderboard), vibration (answer feedback, which you can switch off in Settings), and notifications (for the daily reminder and new version messages; newer Android versions ask for your permission first). The daily reminder is on by default if you allow notifications, and you can turn it off or change its time in the app's Settings. It is scheduled on your phone; no push service or server is used for it. It does not request location, camera, microphone, contacts or file access. The advertising-ID permissions come from the Google Mobile Ads SDK.</p>
 
 <h2>Security and retention</h2>
 <p>Data on your phone stays until you clear it or uninstall the app. Leaderboard data is sent over encrypted connections and is kept and deleted as described <a href="#delete">above</a>. Google's retention is described in its policies. No method of storage or transmission is completely secure.</p>
