@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GyanYatra – Join a friend group</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1b2233; text-align: center; }
+  h1 { line-height: 1.25; }
+  .code { font-size: 2rem; font-weight: 700; letter-spacing: 0.2em; margin: 0.5rem 0; }
+  .button { display: inline-block; padding: 0.9rem 1.4rem; border-radius: 0.5rem; background: #1f4fbf; color: #fff; font-weight: 700; text-decoration: none; }
+  .small { color: #53627d; font-size: 0.95rem; }
+  @media (prefers-color-scheme: dark) { body { background: #12161f; color: #e8ecf5; } .small { color: #a9b4c9; } }
+</style>
+</head>
+<body>
+<!-- Opened from an invitation shared in the app (mobile/src/domain/groups.ts, GROUP_URL). It only
+     hands the code in the link to the app; nothing is stored or sent anywhere. -->
+<h1>GyanYatra · ज्ञानयात्रा</h1>
+
+<div id="invite" hidden>
+  <p>You are invited to a friend group in GyanYatra.<br>तपाईंलाई ज्ञानयात्राको साथीहरूको समूहमा बोलाइएको छ।</p>
+  <p class="small">Group code · समूहको कोड</p>
+  <p class="code" id="code"></p>
+  <p><a class="button" id="open" href="#">Open in GyanYatra · ज्ञानयात्रामा खोल्नुहोस्</a></p>
+  <p class="small">Don't have the app yet? Install it, then open this link again, or type the code under Leaderboard → Friend groups.<br>
+  एप छैन? पहिले इन्स्टल गर्नुहोस्, अनि यो लिङ्क फेरि खोल्नुहोस्, वा लिडरबोर्ड → साथीहरूको समूहमा कोड टाइप गर्नुहोस्।</p>
+  <p><a href="https://play.google.com/store/apps/details?id=com.gyanyatra.quiz">Get GyanYatra on Google Play · Google Play बाट ज्ञानयात्रा लिनुहोस्</a></p>
+</div>
+
+<div id="broken" hidden>
+  <p>This invitation link is not complete. Ask your friend to send it again.<br>यो निमन्त्रणाको लिङ्क पूरा छैन। साथीलाई फेरि पठाउन भन्नुहोस्।</p>
+</div>
+
+<script>
+  var found = /[?&]g=([A-Za-z0-9]{6})(?![A-Za-z0-9])/.exec(location.search);
+  var code = found ? found[1].toUpperCase() : '';
+  if (/^[A-HJ-NP-Z2-9]{6}$/.test(code)) {
+    document.getElementById('code').textContent = code;
+    document.getElementById('open').href = 'gyanyatra://group/' + code;
+    document.getElementById('invite').hidden = false;
+  } else {
+    document.getElementById('broken').hidden = false;
+  }
+</script>
+</body>
+</html>
